@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Simple Registration Form</title>
+  <style>
+       * { box-sizing: border-box; }
+
+    body {
+      font-family: Arial, sans-serif;
+     
+      margin: 0;
+      padding: 0;
+      display: flex;
+      min-height: 100vh;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 420px;
+      border-radius: 10px;
+      padding: 20px 22px;
+    }
+
+    h1 {
+      font-size: 20px;
+      margin: 0 0 15px;
+      text-align: center;
+  
+    }
+
+    .desc {
+      font-size: 15px;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .field {
+      margin-bottom: 14px;
+    }
+
+    label {
+      display: block;
+      font-size: 13px;
+      margin-bottom: 6px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="password"],
+    select {
+      width: 100%;
+      padding: 10px 12px;
+       border: 1px solid #ccd3da;
+       border-radius: 6px;
+      font-size: 14px;
+      background: #fff;
+    }
+
+    input:focus, select:focus {
+      border-color: #3b82f6;
+      box-shadow: 0 0 0 3px rgba(59,130,246,0.15);
+    }
+
+    .row {
+      display: flex;
+      gap: 10px;
+    }
+
+    .row .field {
+      flex: 1;
+      margin-bottom: 0;
+    }
+
+    .checkbox {
+      display: flex;
+       align-items: center;
+        gap: 10px;
+       font-size: 13px;
+      margin: 8px 0 14px;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px 12px;
+        background: #2563eb;
+        color: #fff;
+      border: none;
+      border-radius: 6px;
+        font-size: 15px;
+        cursor: pointer;
+    }
+
+    </style>
+</head>
+
+
+<body>
+  <form class="container" action="#" method="post">
+    <h1>Registretion Form</h1>
+   
+
+    <div class="row">
+      <div class="field">
+        <label for="Name">First name</label>
+        <input id="Name" name="Name" type="text" placeholder="Name" required />
+     
+    <div class="field">
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" placeholder="yor email" required />
+
+    </div>
+
+    <div class="field">
+      <label for="phone">Phone</label>
+      <input id="phone" name="phone" type="text" placeholder=" Phone No." />
+    </div>
+
+    <div class="field">
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" placeholder="write above 6 characters" minlength="6" required />
+    </div>
+
+   
+    <div class="checkbox">
+       
+      <input id="terms" name="terms" type="checkbox" required />
+      <label for="terms">I agree to this </label>
+    </div>
+
+    <button type="submit">Register</button>
+
+  
+</body>
+</html>
